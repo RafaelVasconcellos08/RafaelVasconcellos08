@@ -8,6 +8,8 @@ Ao longo da minha formação, desenvolvi projetos envolvendo Python, C#, JavaScr
 
 Atualmente, também tenho interesse em Inteligência Artificial e Cybersecurity, incluindo um projeto de TCC relacionado a Pentest e IA. ".
 
+### Linguagens e Tecnologias
+
 <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 <img align="left" alt="C#" title="C#" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
 <img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
@@ -23,6 +25,7 @@ Atualmente, também tenho interesse em Inteligência Artificial e Cybersecurity,
 
 <br/> <br/>
 🧠 Áreas de interesse
+
 Inteligência Artificial
 Desenvolvimento de Software
 Backend e APIs
@@ -31,6 +34,7 @@ Segurança da Informação
 Estruturas de Dados e Algoritmos
 Desenvolvimento Mobile
 Sistemas embarcados e IoT
+
 🚀 Projetos
 
 Entre os projetos desenvolvidos estão aplicações Full Stack, APIs, projetos envolvendo estruturas de dados, aplicações mobile com Flutter, sistemas utilizando MongoDB e SQL Server, além de projetos com Arduino e ESP32.
