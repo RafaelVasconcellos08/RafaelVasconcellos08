@@ -24,7 +24,7 @@ Atualmente, também tenho interesse em Inteligência Artificial e Cybersecurity,
 <img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
 
 <br/> <br/>
-🧠 Áreas de interesse
+🧠 Áreas de interesse:
 
 Inteligência Artificial
 Desenvolvimento de Software
@@ -35,7 +35,7 @@ Estruturas de Dados e Algoritmos
 Desenvolvimento Mobile
 Sistemas embarcados e IoT
 
-🚀 Projetos
+🚀 Projetos:
 
 Entre os projetos desenvolvidos estão aplicações Full Stack, APIs, projetos envolvendo estruturas de dados, aplicações mobile com Flutter, sistemas utilizando MongoDB e SQL Server, além de projetos com Arduino e ESP32.
 
